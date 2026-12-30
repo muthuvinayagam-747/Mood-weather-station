@@ -1,0 +1,211 @@
+id,text,mood,source
+1,"I had a wonderful morning smiling with my family over warm breakfast.",Happy,core
+2,"Everything feels bright and joyful today because good news finally arrived.",Happy,core
+3,"Seeing my old friends laugh together made my whole heart full.",Happy,core
+4,"I am so glad we spent the afternoon walking under blue skies.",Happy,core
+5,"That kind compliment really brightened up my entire workday.",Happy,core
+6,"My sister surprised me with homemade cake and I feel truly blessed.",Happy,core
+7,"I love waking up refreshed and grateful for another lovely day.",Happy,core
+8,"Our team shared genuine laughter after finishing the project smoothly.",Happy,core
+9,"Listening to cheerful music while cooking brings me pure happiness.",Happy,core
+10,"It feels great to smile without worrying about anything at all.",Happy,core
+11,"Receiving a heartfelt thank you note filled me with warmth and joy.",Happy,core
+12,"My dog greeted me happily at the door after a busy afternoon.",Happy,core
+13,"Spending sunny weekends gardening with neighbors always cheers me up.",Happy,core
+14,"I feel delighted with how kindly everyone welcomed me here.",Happy,core
+15,"Today turned out far happier and sweeter than I had expected.",Happy,core
+16,"Watching children giggle in the playground made me grin instantly.",Happy,core
+17,"I am cheerful and thankful for all the small blessings around me.",Happy,core
+18,"A warm hug from my parents instantly made me feel loved and happy.",Happy,core
+19,"The pleasant weather and good company put me in a sunny mood.",Happy,core
+20,"I genuinely enjoyed every minute of our cozy dinner celebration.",Happy,core
+21,"Sharing positive stories with colleagues left me beaming with happiness.",Happy,core
+22,"What a lovely smile my friend gave me when we shared lunch.",Happy,core
+23,"I feel genuinely happy and thankful for all the kindness around me.",Happy,core
+24,"Good laughter and bright smiles made this dinner truly delightful.",Happy,core
+25,"Everyone felt joyful and cheerful during the warm family reunion.",Happy,core
+26,"I am delighted to enjoy such pleasant news with my loved ones.",Happy,core
+27,"My heart is full of gratitude and pure joy right now.",Happy,core
+28,"My best friend brought me coffee unexpectedly and it made my whole day happy.",Happy,student
+29,"After visiting my grandparents this weekend I feel genuinely joyful and appreciated.",Happy,student
+30,"Getting good feedback from my professor made me smile all the way home.",Happy,student
+31,"I feel deeply lonely tonight and nothing seems to cheer me up.",Sad,core
+32,"Tears kept falling after I read the heartbreaking goodbye message.",Sad,core
+33,"Everything in the quiet house reminds me of how much I miss her.",Sad,core
+34,"It hurts to realize that our friendship has slowly faded away.",Sad,core
+35,"I felt disappointed and downcast when the trip got canceled again.",Sad,core
+36,"This rainy evening feels heavy with sorrow and unspoken regrets.",Sad,core
+37,"My heart aches because nobody noticed how hard I was trying.",Sad,core
+38,"Saying farewell at the airport left me miserable and empty inside.",Sad,core
+39,"I lost something irreplaceable today and I cannot stop grieving.",Sad,core
+40,"Being left out of the invitation made me feel unwanted and sad.",Sad,core
+41,"Sometimes the sadness hits unexpectedly and makes moving forward hard.",Sad,core
+42,"I have been feeling blue and hopeless since hearing the bad news.",Sad,core
+43,"Watching old photographs tonight brought back painful memories and tears.",Sad,core
+44,"The silence in my apartment feels depressing after everyone moved out.",Sad,core
+45,"I failed to keep my promise and now I feel utterly miserable.",Sad,core
+46,"Even my favorite song sounds melancholy when my spirits are this low.",Sad,core
+47,"Feeling heartbroken after losing a loved one takes so long to heal.",Sad,core
+48,"I cried quietly in my room because everything felt overwhelming and sad.",Sad,core
+49,"My confidence sank and I felt gloomy after receiving harsh rejection.",Sad,core
+50,"Sitting alone at lunch reminded me how isolated I truly feel.",Sad,core
+51,"The gray sky matches the deep sorrow weighing on my chest.",Sad,core
+52,"I miss smiling with my old friends because I feel so lonely.",Sad,core
+53,"Tears and disappointment made tonight feel gloomy and hopeless.",Sad,core
+54,"The sad goodbye left me crying alone with heavy heartbreak.",Sad,core
+55,"I feel depressed and disappointed after losing that precious opportunity.",Sad,core
+56,"Grief and loneliness made this cold evening deeply depressing.",Sad,core
+57,"My spirits are miserable and heartbroken over the painful rejection.",Sad,core
+58,"I walked home alone in the rain feeling really discouraged after the exam.",Sad,student
+59,"Missing my hometown friends makes this semester feel quite lonely and sad.",Sad,student
+60,"When my pet became sick I sat beside him crying all evening.",Sad,student
+61,"I am furious that they broke their agreement without even telling me.",Angry,core
+62,"Stop making excuses because your carelessness ruined weeks of my work.",Angry,core
+63,"It makes my blood boil when people lie directly to my face.",Angry,core
+64,"I slammed the door because I was sick of being unfairly blamed.",Angry,core
+65,"That rude customer screamed at everyone and completely ruined my temper.",Angry,core
+66,"I am outraged by the dishonest decision made behind our backs.",Angry,core
+67,"Why does nobody listen when I repeatedly explain the exact problem.",Angry,core
+68,"My patience has run out after waiting two hours in complete frustration.",Angry,core
+69,"I cannot stand how selfishly he keeps taking credit for our effort.",Angry,core
+70,"Being ignored during an urgent crisis made me absolutely livid.",Angry,core
+71,"I yelled in anger after discovering someone tampered with my files.",Angry,core
+72,"This constant disrespect is infuriating and completely unacceptable to me.",Angry,core
+73,"I am mad that the promise was broken at the very last minute.",Angry,core
+74,"Her arrogant attitude sparked an immediate argument across the table.",Angry,core
+75,"It is frustrating and unfair that I always carry everyone else's mess.",Angry,core
+76,"My jaw clenched in rage as the traffic stayed blocked for nothing.",Angry,core
+77,"I hate being falsely accused of mistakes I clearly never made.",Angry,core
+78,"The unfair penalty triggered fierce anger from the whole locker room.",Angry,core
+79,"I lost my temper when the app crashed and erased my entire report.",Angry,core
+80,"That reckless driver almost hit us and made me furiously upset.",Angry,core
+81,"I am deeply irritated by the endless broken promises and excuses.",Angry,core
+82,"His rude excuses made me angry, annoyed, and completely frustrated.",Angry,core
+83,"I am furious and outraged by that unfair and selfish lie.",Angry,core
+84,"That infuriating argument filled me with bitter rage and anger.",Angry,core
+85,"I am annoyed and livid when people unfairly ignore my patience.",Angry,core
+86,"My temper flared in frustration after another dishonest excuse.",Angry,core
+87,"I hate rude behavior that sparks anger and bitter arguments.",Angry,core
+88,"It made me really angry when my teammate skipped the presentation rehearsal again.",Angry,student
+89,"I got frustrated and snapped because someone copied my lab notes without asking.",Angry,student
+90,"Finding out the bus left early on purpose totally ruined my mood and angered me.",Angry,student
+91,"I finally achieved my dream and I cannot contain my excitement.",Excited,core
+92,"We got front row concert tickets and I am thrilled beyond words.",Excited,core
+93,"I am bursting with energy about starting my new job next Monday.",Excited,core
+94,"What an unbelievable victory we just pulled off in the final seconds.",Excited,core
+95,"I can hardly wait for our summer adventure to Italy next week.",Excited,core
+96,"Opening the acceptance letter made me jump up and cheer loudly.",Excited,core
+97,"Today is going to be amazing because our launch goes live tonight.",Excited,core
+98,"I am pumped to unveil the prototype we built over six thrilling months.",Excited,core
+99,"Every part of me is buzzing with anticipation for tomorrow's festival.",Excited,core
+100,"We just won first place in the national hackathon competition.",Excited,core
+101,"I am ecstatic to announce that we are finally moving into our dream home.",Excited,core
+102,"My hands are shaking with excitement before stepping onto the stage.",Excited,core
+103,"Surprising my brother with flight tickets is going to be so awesome.",Excited,core
+104,"I am super eager to meet the author at the book signing event.",Excited,core
+105,"That unexpected promotion has me feeling unstoppable and exhilarated.",Excited,core
+106,"I literally cheered when the scholarship approval email popped up.",Excited,core
+107,"This might be the most thrilling opportunity of my entire career.",Excited,core
+108,"Counting down every single hour until the championship game begins.",Excited,core
+109,"I feel electrified about exploring a brand new city all by myself.",Excited,core
+110,"Our startup signed its first major client and we are celebrating wildly.",Excited,core
+111,"I am stoked to dive into this fantastic creative collaboration.",Excited,core
+112,"I am so excited and thrilled to achieve this amazing victory!",Excited,core
+113,"We cannot wait for this awesome concert adventure to begin!",Excited,core
+114,"I am ecstatic and pumped about our thrilling achievement today!",Excited,core
+115,"Everyone cheered with pure excitement after winning the big prize!",Excited,core
+116,"I am eager and exhilarated to start this dream opportunity!",Excited,core
+117,"Celebrating our huge launch victory feels unbelievable and awesome!",Excited,core
+118,"I just got shortlisted for my dream internship and I am super excited.",Excited,student
+119,"Our college robotics team qualified for the finals and we are thrilled.",Excited,student
+120,"I cannot wait to try out the new camera lens I saved up for months.",Excited,student
+121,"Sitting beside the quiet lake at dawn makes my mind completely calm.",Calm,core
+122,"I took three slow deep breaths and let all tension drift away.",Calm,core
+123,"Everything feels steady, balanced, and peaceful inside my home tonight.",Calm,core
+124,"A gentle evening breeze through the open window brings serene comfort.",Calm,core
+125,"After meditating for twenty minutes I feel relaxed and clearheaded.",Calm,core
+126,"Sipping herbal tea while listening to soft rain feels deeply soothing.",Calm,core
+127,"There is no rush today so I am enjoying a quiet unhurried morning.",Calm,core
+128,"Walking slowly through the pine forest restored my inner tranquility.",Calm,core
+129,"I feel at ease knowing everything important is thoughtfully handled.",Calm,core
+130,"Soft instrumental music helps me unwind peacefully after long meetings.",Calm,core
+131,"The stillness of early sunrise gave me a grounded and restful feeling.",Calm,core
+132,"Reading a gentle novel in a cozy chair keeps my thoughts serene.",Calm,core
+133,"I feel composed and centered even when the schedule looks busy.",Calm,core
+134,"Warm afternoon sunlight across the porch makes everything feel harmonious.",Calm,core
+135,"Taking a quiet bath with lavender scent eased away every worry.",Calm,core
+136,"My breathing slowed down naturally as I watched clouds drift peacefully.",Calm,core
+137,"I appreciate these still quiet moments when nothing demands my attention.",Calm,core
+138,"A restful stretch and calm conversation settled my restless thoughts.",Calm,core
+139,"The coastal air felt cool, smooth, and deeply reassuring all evening.",Calm,core
+140,"I am content to simply pause, reflect, and enjoy this tranquil hour.",Calm,core
+141,"A peaceful walk along the river helped me stay balanced and serene.",Calm,core
+142,"Slow breathing and gentle tea left me calm, serene, and relaxed.",Calm,core
+143,"I feel peaceful, quiet, and grounded during this restful evening.",Calm,core
+144,"Meditation brought deep tranquility and soothing calm to my mind.",Calm,core
+145,"Enjoying a soft breeze in the quiet garden feels tranquil and balanced.",Calm,core
+146,"I am relaxed and at ease after a gentle slow walk in nature.",Calm,core
+147,"Stillness and peaceful comfort eased away tension until I felt calm.",Calm,core
+148,"After finishing all my assignments I enjoyed a calm evening listening to soft piano.",Calm,student
+149,"Studying near the quiet library window made me feel relaxed and focused.",Calm,student
+150,"Taking a slow walk at sunset always calms my mind after a hectic week.",Calm,student
+151,"Nothing interesting is happening today and time feels painfully slow.",Bored,core
+152,"I have been staring at the blank ceiling for almost an hour.",Bored,core
+153,"This repetitive lecture is so dull that I can barely stay awake.",Bored,core
+154,"Scrolling through the exact same feed again feels completely pointless.",Bored,core
+155,"I have nothing to do this afternoon and everything feels tedious.",Bored,core
+156,"The long waiting room visit dragged on with endless uninteresting delays.",Bored,core
+157,"Watching paint dry would probably be more entertaining than this meeting.",Bored,core
+158,"I feel unmotivated and sleepy doing the same routine task again.",Bored,core
+159,"Every single movie on the list looks predictable and utterly boring.",Bored,core
+160,"I kept yawning throughout the monotonous spreadsheet review this morning.",Bored,core
+161,"My mind wandered because the discussion lacked any spark or interest.",Bored,core
+162,"There is zero excitement left in this flat, uneventful weekend.",Bored,core
+163,"I tried three hobbies today and still felt restless and unengaged.",Bored,core
+164,"The slow afternoon stretched endlessly with nothing fresh to occupy me.",Bored,core
+165,"Reading those dry instructions over and over makes me feel sluggish.",Bored,core
+166,"I am bored out of my mind sitting in another quiet airport terminal.",Bored,core
+167,"The conversation went in dull circles until everyone stopped paying attention.",Bored,core
+168,"Even playing video games feels stale and repetitive to me lately.",Bored,core
+169,"Another ordinary weekday passed without a single memorable moment.",Bored,core
+170,"I checked the clock five times because the seminar felt endlessly dry.",Bored,core
+171,"Doing identical data entry rows all day left me completely bored.",Bored,core
+172,"This dull and tedious routine makes me yawn with pure boredom.",Bored,core
+173,"Nothing interesting to do makes this slow meeting feel boring and dry.",Bored,core
+174,"I feel sluggish, sleepy, and unmotivated during this repetitive lecture.",Bored,core
+175,"Monotonous slides and endless waiting left everyone totally bored.",Bored,core
+176,"Staring at the clock during a pointless task feels painfully tedious.",Bored,core
+177,"Everything is stale, flat, and uninteresting so I feel unengaged.",Bored,core
+178,"I sat through a two hour attendance meeting feeling totally bored and sleepy.",Bored,student
+179,"When the Wi-Fi went down in the hostel we had nothing to do and got bored.",Bored,student
+180,"Listening to the same monotonous slides read aloud made the whole class yawn.",Bored,student
+181,"My heart is pounding because I am terrified of what might happen next.",Fearful,core
+182,"Hearing strange footsteps outside in the dark filled me with dread.",Fearful,core
+183,"I feel anxious and scared walking down that unlit alley alone.",Fearful,core
+184,"The sudden loud bang startled me and left my hands trembling.",Fearful,core
+185,"I am worried sick that the medical test results might be serious.",Fearful,core
+186,"Stepping onto the high glass bridge triggered overwhelming panic inside me.",Fearful,core
+187,"A sharp wave of fear washed over me when the plane hit turbulence.",Fearful,core
+188,"I keep imagining worst case scenarios and feeling deeply frightened.",Fearful,core
+189,"The thought of speaking before hundreds of strangers terrifies me.",Fearful,core
+190,"I felt uneasy and nervous as the storm knocked out all electricity.",Fearful,core
+191,"My chest tightened with anxiety right before opening the warning letter.",Fearful,core
+192,"Getting lost in an unfamiliar neighborhood after midnight scared me badly.",Fearful,core
+193,"I dread making a huge mistake that could ruin everything I built.",Fearful,core
+194,"Cold sweat broke out when the warning siren echoed across campus.",Fearful,core
+195,"I feel frozen with apprehension about how tomorrow's interview will go.",Fearful,core
+196,"Something about that eerie silence made me feel strangely alarmed.",Fearful,core
+197,"I am frightened to check my phone because I fear awful news.",Fearful,core
+198,"The uncertainty around the sudden layoffs leaves everyone tense and afraid.",Fearful,core
+199,"My voice trembled nervously as the intimidating examiner leaned forward.",Fearful,core
+200,"I barely slept because frightening nightmares kept waking me up repeatedly.",Fearful,core
+201,"Panic set in quickly when I realized I could not locate my passport.",Fearful,core
+202,"I am terrified and afraid of what that dark noise could mean.",Fearful,core
+203,"Overwhelming anxiety and fear made my hands tremble in panic.",Fearful,core
+204,"I feel scared, nervous, and worried about the frightening uncertainty.",Fearful,core
+205,"A sudden wave of dread and alarm left me uneasy and frightened.",Fearful,core
+206,"Fear of failing triggers sharp panic and nervous anxiety inside me.",Fearful,core
+207,"That eerie blackout in the dark terrified and startled us badly.",Fearful,core
+208,"I feel really nervous and scared about presenting my thesis in front of the panel.",Fearful,student
+209,"Walking back to the dorm during the blackout made my heart race with fear.",Fearful,student
+210,"I am anxious that I might forget everything I studied once the viva begins.",Fearful,student

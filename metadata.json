@@ -1,0 +1,6 @@
+{
+  "name": "Mood Weather Station",
+  "description": "AI-based sentence mood detection system using TF-IDF and Multinomial Naive Bayes to classify text into seven weather conditions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
